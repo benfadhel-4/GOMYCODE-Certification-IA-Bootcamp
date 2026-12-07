@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WAEL BEN FADHEL</title>
+
+    <!-- Import de la police Google Fonts (Roboto) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Liaison du fichier CSS externe (Tâche 20) -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Barre de navigation -->
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#work">Projets</a></li>
+          <li><a href="#resume">Parcours</a></li>
+          <li><a href="#contact-section">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Section Accueil / Hero -->
+      <section id="home">
+        <h1>Bonjour, je suis Wael Benfadhel</h1>
+        <p class="intro">Développeur Full Stack .NET.</p>
+      </section>
+
+      <!-- Section À propos -->
+      <section id="about">
+        <h2>À propos de moi</h2>
+        <p class="soustitre">
+          Je suis Wael, actuellement Développeur Full Stack. Je conçois des
+          systèmes backend performants, des interfaces utilisateur dynamiques et
+          des applications orientées données.
+        </p>
+      </section>
+
+      <!-- Section Mes travaux & projets -->
+      <section id="work">
+        <h2>Mes travaux & projets</h2>
+        <p>
+          Voici quelques-uns des principaux projets techniques et systèmes que
+          j'ai développés :
+        </p>
+        <ul>
+          <li class="competence">
+            <strong>Systèmes de suivi de production :</strong> Développement de
+            requêtes SQL et de procédures stockées dans SQL Server intégrées à
+            des API Web C# et ASP.NET.
+          </li>
+          <li class="competence favori">
+            <strong>Reporting industriel :</strong> Conception de rapports à
+            l'aide de Crystal Reports XI.
+          </li>
+          <li class="competence">
+            <strong>IA & Apprentissage automatique :</strong> Création d'un
+            système d'analyse des expressions faciales et des émotions en temps
+            réel à l'aide de réseaux de neurones convolutifs (CNN).
+          </li>
+        </ul>
+      </section>
+
+      <!-- Section Mes objectifs -->
+      <section id="objectifs">
+        <h2>Mes objectifs</h2>
+        <ul>
+          <li>
+            Approfondir l'intégration de modèles d'IA en temps réel sur des flux
+            de production.
+          </li>
+          <li>Développer des solutions applicable au industrie.</li>
+        </ul>
+      </section>
+
+      <!-- Défi supplémentaire : Section Mes centres d'intérêt -->
+      <section id="interets">
+        <h2 id="titre-interets">Mes centres d’intérêt</h2>
+        <ul>
+          <li class="centre-interet">
+            Intelligence Artificielle & Deep Learning
+          </li>
+          <li class="centre-interet">Automatique et systèmes industriels</li>
+        </ul>
+      </section>
+
+      <!-- Section Parcours / CV -->
+      <section id="resume">
+        <h2>Mon parcours</h2>
+        <h3>Formation & Expérience</h3>
+        <table>
+          <tr>
+            <th>Période</th>
+            <th>Rôle / Diplôme</th>
+            <th>Établissement</th>
+          </tr>
+          <tr>
+            <td>2023 - Présent</td>
+            <td>Développeur Full Stack</td>
+            <td>Groupe VTL (Industrie du textile et de l'habillement)</td>
+          </tr>
+          <tr>
+            <td>2023</td>
+            <td>Diplôme National d'Ingénieur en Informatique (Data Science)</td>
+            <td>ESPRIT</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- Section Contact -->
+      <section id="contact-section">
+        <h2>Me contacter</h2>
+
+        <p class="important">
+          N'hésitez pas à me contacter via le formulaire ci-dessous pour toute
+          opportunité de collaboration professionnelle ou de projet technique !
+        </p>
+
+        <p id="contact">
+          Email : wael12345benfadhel@gmail.com | Localisation : Nabeul / Tunis
+        </p>
+
+        <form action="#" method="POST">
+          <div>
+            <label for="name">Nom :</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div>
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div>
+            <label for="message">Message :</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <div>
+            <button type="submit">Envoyer le message</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+      <p>&copy; 2026 Wael Benfadhel. Tous droits réservés.</p>
+    </footer>
+  </body>
+</html>
